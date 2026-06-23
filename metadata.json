@@ -1,0 +1,6 @@
+{
+  "name": "Terras de São Bento - Indaiatuba",
+  "description": "Landing page oficial de lançamento do condomínio de alto padrão Terras de São Bento em Indaiatuba, SP. Lotes exclusivos a partir de 300m² planos com ampla infraestrutura de lazer e condições imperdíveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
